@@ -1,0 +1,8 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+requests
+pytest
+python-multipart
+huggingface_hub
